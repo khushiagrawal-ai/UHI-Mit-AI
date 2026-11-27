@@ -110,7 +110,8 @@ Ensure you have the following installed:
 
 ### 1. Clone the Repository
 
-```bash https://github.com/khushiagrawal-ai/UHI-Mit-AI.git
+``` bash  git clone https://github.com/khushiagrawal-ai/UHI-Mit-AI.git
+cd UHI-Mit-AI
 ```
 
 ### 2. Install Dependencies
